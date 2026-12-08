@@ -1,0 +1,15 @@
+[user]
+	name = Angad
+	email = angadsankhla09@gmail.com
+[credential]
+	helper = store
+[credential "https://github.com"]
+	helper =
+	helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !gh auth git-credential
+
+# Machine-specific settings (safe.directory, absolute paths); not tracked in git
+[include]
+	path = ~/.gitconfig.local
