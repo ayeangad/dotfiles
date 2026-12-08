@@ -1,0 +1,14 @@
+# Per-machine overrides and secrets
+ghostty/config.local
+*.local
+.env*
+
+# Editor / backup junk
+*.swp
+*.bak
+*.save
+.DS_Store
+
+# Runtime files apps write next to their configs
+btop/btop.log
+macos/karabiner/automatic_backups/

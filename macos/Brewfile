@@ -1,0 +1,25 @@
+# brew bundle --file=macos/Brewfile
+tap "nikitabobko/tap"
+
+# Terminal + editor
+brew "tmux"
+brew "neovim"
+cask "ghostty"
+cask "neovide"
+cask "font-jetbrains-mono-nerd-font"
+
+# Window management + keyboard
+cask "nikitabobko/tap/aerospace"
+cask "karabiner-elements"
+
+# CLI tools used by the nvim / shell config
+brew "git"
+brew "gh"
+brew "lazygit"
+brew "yazi"
+brew "ripgrep"
+brew "fd"
+brew "fzf"
+brew "btop"
+brew "nvm"
+brew "uv"
