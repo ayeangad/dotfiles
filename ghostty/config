@@ -50,3 +50,6 @@ custom-shader = ~/.config/ghostty/shaders/cursor_smear_fade.glsl
 
 window-padding-x = 0
 window-padding-y = 0
+
+# Per-machine overrides (e.g. bigger font on macOS); not tracked in git
+config-file = ?config.local

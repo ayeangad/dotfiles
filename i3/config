@@ -59,6 +59,7 @@ exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
 # NetworkManager is the most popular way to manage wireless networks on Linux,
 # and nm-applet is a desktop environment-independent system tray GUI for it.
 exec --no-startup-id nm-applet
+exec --no-startup-id /usr/lib/policykit-1-gnome/polkit-gnome-authentication-agent-1
 
 # Use pactl to adjust volume in PulseAudio.
 #set $refresh_i3status killall -SIGUSR1 i3status
@@ -219,7 +220,7 @@ bindsym $mod+r mode "resize"
 # Start i3bar to display a workspace bar (plus the system information i3status
 # finds out, if available)
 bar {
-        status_command i3status -c /home/angad/.config/i3status/config
+        status_command i3status -c ~/.config/i3status/config
 }
 
 assign [class="zen"] 1
@@ -229,7 +230,7 @@ exec --no-startup-id zen
 exec_always --no-startup-id xinput set-prop "SYNA7DB5:01 06CB:CD41 Touchpad" "libinput Natural Scrolling Enabled" 1
 
 
-exec_always --no-startup-id feh --bg-fill ~/Downloads/musashi.jpg
+exec_always --no-startup-id feh --bg-fill ~/dotfiles/wallpaper/musashi.jpg
 
 # Force swap Caps/Esc for the Hive65
 exec_always --no-startup-id setxkbmap -option caps:swapescape

@@ -2,12 +2,29 @@ if vim.loader then
 	vim.loader.enable()
 end
 
+-- ADD THESE TWO LINES HERE:
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1
+
+if vim.loader then
+	vim.loader.enable()
+end
+
+vim.opt.wrap = true
+vim.keymap.set({ "i", "n", "v" }, "<Caps_Lock>", "<Esc>", { noremap = true, silent = true })
+-- Navigate visual/wrapped lines instead of physical lines
+vim.keymap.set("n", "j", "v:count == 0 ? 'gj' : 'j'", { expr = true, silent = true })
+vim.keymap.set("n", "k", "v:count == 0 ? 'gk' : 'k'", { expr = true, silent = true })
+
 _G.dd = function(...)
 	require("util.debug").dump(...)
 end
 vim.print = _G.dd
 
 require("config.lazy")
+--
+-- Override Shift+X to delete the current buffer
+vim.keymap.set("n", "X", ":bdelete<CR>", { noremap = true, silent = true, desc = "Delete Buffer" })
 
 if vim.g.neovide then
 	-- The video uses a quick, snappy jump. 0.13 is the classic default that gives
@@ -24,3 +41,5 @@ if vim.g.neovide then
 	-- To match the smooth scrolling he demonstrates with his trackpad tool
 	vim.g.neovide_scroll_animation_length = 0.3
 end
+
+vim.opt.shell = "/bin/zsh"

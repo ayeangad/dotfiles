@@ -28,7 +28,10 @@ keymap.set("n", "dw", 'vb"_d')
 
 -- Select all
 keymap.set("n", "<C-a>", "gg<S-v>G")
-
+--
+-- Scroll half page and keep cursor in the middle
+vim.keymap.set("n", "<C-d>", "<C-d>zz", { desc = "Scroll down and center" })
+vim.keymap.set("n", "<C-u>", "<C-u>zz", { desc = "Scroll up and center" })
 -- Save with root permission (not working for now)
 --vim.api.nvim_create_user_command('W', 'w !sudo tee > /dev/null %', {})
 
@@ -94,3 +97,6 @@ vim.keymap.set("i", "<C-BS>", "<C-w>", { desc = "Delete word backward" })
 -- The terminal fallback (Add these two lines!)
 vim.keymap.set("i", "<C-h>", "<C-w>", { desc = "Delete word backward (Terminal fallback)" })
 vim.keymap.set("c", "<C-h>", "<C-w>", { desc = "Delete word backward (Terminal fallback)" })
+
+-- Telescope Document Symbols
+vim.keymap.set("n", "<leader>ds", "<cmd>Telescope lsp_document_symbols<cr>", { desc = "Document Symbols" })

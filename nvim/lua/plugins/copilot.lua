@@ -1,6 +1,6 @@
 return {
   "zbirenbaum/copilot.lua",
   opts = {
-    copilot_node_command = "/home/angad/.nvm/versions/node/v24.14.1/bin/node",
+    copilot_node_command = vim.fn.exepath("node") ~= "" and vim.fn.exepath("node") or "node",
   },
 }
