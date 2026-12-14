@@ -66,7 +66,6 @@ case "$OS" in
     ;;
   Darwin)
     link macos/aerospace.toml "$HOME/.aerospace.toml"
-    link macos/karabiner      "$HOME/.config/karabiner"
     # Retina screens need a bigger font than the Linux laptop; Option acts as Alt for tmux/nvim
     if [ ! -f "$DOT/ghostty/config.local" ]; then
       printf 'font-size = 14\nmacos-option-as-alt = true\n' > "$DOT/ghostty/config.local"

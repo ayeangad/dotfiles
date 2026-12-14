@@ -31,14 +31,13 @@ Clone to `~/dotfiles`: the i3 wallpaper path points there.
 | `keyd/default.conf` | `/etc/keyd/default.conf` (copied with sudo) | Linux |
 | `wallpaper/` | used by i3 | Linux |
 | `macos/aerospace.toml` | `~/.aerospace.toml` | macOS |
-| `macos/karabiner/` | `~/.config/karabiner` | macOS |
-| `macos/Brewfile` | `brew bundle` | macOS |
+| `macos/Brewfile` (incl. Raycast) | `brew bundle` | macOS |
 
 ## Keys that carry over
 
 **tmux** (same on both): prefix is `Ctrl+a`; `prefix h/j/k/l` moves between panes; `Ctrl+Tab` / `Ctrl+Shift+Tab` switches windows (Ghostty sends the escape codes for these); vi copy mode; mouse on.
 
-**Caps Lock**: tap for Escape, hold for Control, and Escape becomes Caps Lock. That's keyd on Linux and Karabiner-Elements on macOS. Open Karabiner once after install and grant it the permissions it asks for.
+**Caps Lock**: on Linux, keyd makes it tap for Escape, hold for Control, and Escape becomes Caps Lock. On macOS, set System Settings → Keyboard → Keyboard Shortcuts → Modifier Keys → Caps Lock key to Escape (no extra app).
 
 **Window manager**: i3's `Super` is `Option` in AeroSpace, because macOS owns the Cmd shortcuts.
 
@@ -56,7 +55,7 @@ Clone to `~/dotfiles`: the i3 wallpaper path points there.
 | Terminal | `Super + Enter` | `Option + Enter` (Ghostty) |
 | Close window | `Super+Shift+q` | `Option+Shift+q` |
 | Screenshot | `Super+Shift+s` (flameshot) | `Option+Shift+s` (to clipboard) |
-| App launcher | `Super + d` (rofi) | `Cmd + Space` (Spotlight) |
+| App launcher | `Super + d` (rofi) | `Option + d` (Raycast; set the hotkey in Raycast settings) |
 
 **zsh**: vi mode, `Ctrl+Backspace` deletes a word, `h/j/k/l` moves through the completion menu.
 

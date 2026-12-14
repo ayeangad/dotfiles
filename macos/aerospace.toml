@@ -2,6 +2,12 @@
 # Super ($mod) on Linux = Option (alt) here, because Cmd shortcuts belong to macOS.
 # Docs: https://nikitabobko.github.io/AeroSpace/guide
 
+config-version = 2
+
+# Version 2 no longer keeps workspaces alive based on keybindings, so list them here
+# (keeps the old behavior: 1-10 always exist, matching alt-1 .. alt-0)
+persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+
 start-at-login = true
 
 # Off so that split h / split v behave like i3
@@ -26,7 +32,9 @@ outer.right = 0
 alt-enter = 'exec-and-forget open -n -a Ghostty'
 alt-shift-q = 'close'
 alt-shift-s = 'exec-and-forget screencapture -i -c'   # flameshot gui equivalent (to clipboard)
-# alt-d (rofi): use Cmd+Space (Spotlight) or Raycast on macOS
+alt-shift-a = 'exec-and-forget screencapture -c'      # whole screen to clipboard
+alt-shift-w = 'exec-and-forget screencapture -iW -c'  # click a window to clipboard
+# alt-d (rofi): left unbound here so Raycast can use Option+d as its hotkey
 
 # Focus (i3 defaults: j k l ;)
 alt-j = 'focus left'
@@ -58,16 +66,16 @@ alt-e = 'layout tiles horizontal vertical' # i3 toggle split
 alt-shift-space = 'layout floating tiling'
 
 # Workspaces
-alt-1 = 'workspace 1'
-alt-2 = 'workspace 2'
-alt-3 = 'workspace 3'
-alt-4 = 'workspace 4'
-alt-5 = 'workspace 5'
-alt-6 = 'workspace 6'
-alt-7 = 'workspace 7'
-alt-8 = 'workspace 8'
-alt-9 = 'workspace 9'
-alt-0 = 'workspace 10'
+alt-1 = 'exec-and-forget ~/dotfiles/macos/aerospace-workspace.sh 1'
+alt-2 = 'exec-and-forget ~/dotfiles/macos/aerospace-workspace.sh 2'
+alt-3 = 'exec-and-forget ~/dotfiles/macos/aerospace-workspace.sh 3'
+alt-4 = 'exec-and-forget ~/dotfiles/macos/aerospace-workspace.sh 4'
+alt-5 = 'exec-and-forget ~/dotfiles/macos/aerospace-workspace.sh 5'
+alt-6 = 'exec-and-forget ~/dotfiles/macos/aerospace-workspace.sh 6'
+alt-7 = 'exec-and-forget ~/dotfiles/macos/aerospace-workspace.sh 7'
+alt-8 = 'exec-and-forget ~/dotfiles/macos/aerospace-workspace.sh 8'
+alt-9 = 'exec-and-forget ~/dotfiles/macos/aerospace-workspace.sh 9'
+alt-0 = 'exec-and-forget ~/dotfiles/macos/aerospace-workspace.sh 10'
 
 alt-shift-1 = 'move-node-to-workspace 1'
 alt-shift-2 = 'move-node-to-workspace 2'

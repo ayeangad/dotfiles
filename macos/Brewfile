@@ -5,12 +5,13 @@ tap "nikitabobko/tap"
 brew "tmux"
 brew "neovim"
 cask "ghostty"
-cask "neovide"
 cask "font-jetbrains-mono-nerd-font"
 
 # Window management + keyboard
 cask "nikitabobko/tap/aerospace"
-cask "karabiner-elements"
+
+# Launcher (rofi equivalent; set its hotkey to Option+d)
+cask "raycast"
 
 # CLI tools used by the nvim / shell config
 brew "git"

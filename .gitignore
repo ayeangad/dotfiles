@@ -11,4 +11,3 @@ ghostty/config.local
 
 # Runtime files apps write next to their configs
 btop/btop.log
-macos/karabiner/automatic_backups/

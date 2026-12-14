@@ -128,7 +128,6 @@ zstyle :prompt:pure:prompt:success color red
 # 3. Turn off the execution time (the '6s' part)
 PURE_CMD_MAX_EXEC_TIME=999999
 
-alias nv='neovide . > /dev/null 2>&1 & disown'
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
